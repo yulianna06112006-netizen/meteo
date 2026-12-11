@@ -1,0 +1,4 @@
+mysql-connector-python>=8.0
+openpyxl>=3.1
+reportlab>=4.0
+pyinstaller>=6.0; platform_system == "Windows"
